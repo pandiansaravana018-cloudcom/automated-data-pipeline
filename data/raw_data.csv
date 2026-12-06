@@ -1,0 +1,13 @@
+
+order_id,customer,product,quantity,price
+101,Arun,Laptop,1,50000
+102,Ravi,Mouse,2,500
+103,Priya,Keyboard,1,1200
+104,Arun,Monitor,1,12000
+105,Kiran,Mouse,3,500
+106,Ravi,Laptop,1,50000
+107,Priya,Mouse,2,500
+108,Kiran,Keyboard,1,1200
+108,Kiran,Keyboard,1,1200
+109,,Mouse,2,500
+110,Arun,Laptop,-1,50000
