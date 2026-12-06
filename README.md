@@ -61,7 +61,7 @@ automated-data-pipeline/
 
 Clone the repository:
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/pandiansaravana018-cloudcom/automated-data-pipeline.git
 
 Navigate to the project:
 
@@ -105,3 +105,4 @@ Generate visualizations:
 ## Author
 
 Data Science and AI Student
+
